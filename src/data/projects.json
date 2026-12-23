@@ -1,0 +1,336 @@
+[
+  {
+    "slug": "dha-islamabad-phase-5",
+    "name": "DHA Islamabad Phase 5 Files & Plots",
+    "developer": "Defence Housing Authority",
+    "society": "DHA Islamabad",
+    "type": "residential",
+    "status": "ready",
+    "location": "DHA Phase 5, Islamabad Expressway",
+    "sizes": [
+      "5 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 15000000,
+    "paymentPlan": {
+      "downPayment": "100% on transfer (ready plots)",
+      "installments": "Resale / cash deals only",
+      "possession": "Immediate on transfer"
+    },
+    "amenities": [
+      "Gated community",
+      "24/7 security",
+      "Carpeted roads",
+      "Parks & masjid",
+      "Commercial zones"
+    ],
+    "highlights": [
+      "Prime developed sector of DHA Islamabad",
+      "Ideal for home construction and long-term investment"
+    ],
+    "gallery": [],
+    "featured": true
+  },
+  {
+    "slug": "bahria-town-islamabad",
+    "name": "Bahria Town Islamabad Residential & Commercial",
+    "developer": "Bahria Town Pvt. Ltd.",
+    "society": "Bahria Town Islamabad",
+    "type": "mixed",
+    "status": "ready",
+    "location": "Bahria Town Phases 1–8, GT Road",
+    "sizes": [
+      "5 marla",
+      "8 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 12000000,
+    "paymentPlan": {
+      "downPayment": "100% on transfer (secondary market)",
+      "installments": "Selected new inventories only",
+      "possession": "Immediate in developed blocks"
+    },
+    "amenities": [
+      "Planned community",
+      "Underground electrification",
+      "Hospitals & schools",
+      "Cineplex & commercial hubs"
+    ],
+    "highlights": [
+      "Mature community with strong rental demand",
+      "Options for houses, plots and commercials"
+    ],
+    "gallery": [
+      {
+        "src": "/photos/bahria-town.jpg",
+        "alt": "Houses on the hillside in Bahria Town, Rawalpindi"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "bahria-enclave",
+    "name": "Bahria Enclave Islamabad",
+    "developer": "Bahria Town Pvt. Ltd.",
+    "society": "Bahria Enclave",
+    "type": "residential",
+    "status": "under-construction",
+    "location": "Bahria Enclave, Near Park View City",
+    "sizes": [
+      "5 marla",
+      "8 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 10000000,
+    "paymentPlan": {
+      "downPayment": "30% at booking (for remaining inventories)",
+      "installments": "2–3 years easy installments",
+      "possession": "Available in developed blocks"
+    },
+    "amenities": [
+      "Hill-top views",
+      "Parks & zoo",
+      "Commercial areas",
+      "Masjid & community facilities"
+    ],
+    "highlights": [
+      "Scenic views with fast-paced development",
+      "Attractive for both residence and mid-term investment"
+    ],
+    "gallery": [
+      {
+        "src": "/photos/bahria-enclave.jpg",
+        "alt": "Entrance gate of Bahria Enclave Islamabad"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "gulberg-greens",
+    "name": "Gulberg Greens Farmhouses",
+    "developer": "IBCO & MPCHS (Joint)",
+    "society": "Gulberg Greens",
+    "type": "residential",
+    "status": "ready",
+    "location": "Gulberg Greens, Islamabad Expressway",
+    "sizes": [
+      "4 kanal",
+      "5 kanal"
+    ],
+    "priceFrom": 45000000,
+    "paymentPlan": {
+      "downPayment": "Full & partial payment options",
+      "installments": "Developer files occasionally available",
+      "possession": "Available in most blocks"
+    },
+    "amenities": [
+      "Farmhouses community",
+      "Wide boulevards",
+      "Commercial centers",
+      "Schools & masjid"
+    ],
+    "highlights": [
+      "High-end farmhouse living on Islamabad Expressway",
+      "Strong capital gain potential"
+    ],
+    "gallery": [],
+    "featured": false
+  },
+  {
+    "slug": "gulberg-residencia",
+    "name": "Gulberg Residencia Residential Plots",
+    "developer": "IBCO & MPCHS",
+    "society": "Gulberg Residencia",
+    "type": "residential",
+    "status": "under-construction",
+    "location": "Gulberg Residencia, Islamabad Expressway",
+    "sizes": [
+      "5 marla",
+      "7 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 9000000,
+    "paymentPlan": {
+      "downPayment": "Varies per block / developer",
+      "installments": "Up to 2–3 years on new inventories",
+      "possession": "Available in several developed blocks"
+    },
+    "amenities": [
+      "Plotted community",
+      "Parks & schools planned",
+      "Access to Gulberg Greens commercial"
+    ],
+    "highlights": [
+      "Mid-term investment hotspot along Islamabad Expressway",
+      "Mix of possession and non-possession options"
+    ],
+    "gallery": [],
+    "featured": false
+  },
+  {
+    "slug": "faisal-town-phase-2",
+    "name": "Faisal Town Phase 2",
+    "developer": "ZEDEM International",
+    "society": "Faisal Town Phase 2",
+    "type": "residential",
+    "status": "booking-open",
+    "location": "Near Thalian Interchange, Islamabad",
+    "sizes": [
+      "5 marla",
+      "8 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 3500000,
+    "paymentPlan": {
+      "downPayment": "15–20% at booking",
+      "installments": "3.5–4 year installment plan",
+      "possession": "Expected after development milestones"
+    },
+    "amenities": [
+      "Planned community",
+      "Gated entries",
+      "Parks & masjid",
+      "Commercial avenues"
+    ],
+    "highlights": [
+      "Early-stage project with strong upside potential",
+      "Affordable entry for Islamabad periphery"
+    ],
+    "gallery": [],
+    "featured": true
+  },
+  {
+    "slug": "multi-gardens-b17",
+    "name": "Multi Gardens B-17",
+    "developer": "MPCHS",
+    "society": "Multi Gardens B-17",
+    "type": "mixed",
+    "status": "ready",
+    "location": "B-17, GT Road Islamabad",
+    "sizes": [
+      "5 marla",
+      "8 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 8000000,
+    "paymentPlan": {
+      "downPayment": "Full payment on transfer (resale)",
+      "installments": "Occasional new inventories",
+      "possession": "Available in most blocks"
+    },
+    "amenities": [
+      "Wide roads",
+      "Parks & schools",
+      "Commercial markets"
+    ],
+    "highlights": [
+      "Well-populated society with reasonable prices",
+      "Good rental and resale activity"
+    ],
+    "gallery": [],
+    "featured": false
+  },
+  {
+    "slug": "capital-smart-city",
+    "name": "Capital Smart City Islamabad",
+    "developer": "FDH & HRL",
+    "society": "Capital Smart City",
+    "type": "mixed",
+    "status": "under-construction",
+    "location": "Near M-2 Motorway, Islamabad",
+    "sizes": [
+      "5 marla",
+      "7 marla",
+      "10 marla",
+      "1 kanal",
+      "commercial"
+    ],
+    "priceFrom": 4500000,
+    "paymentPlan": {
+      "downPayment": "10–20% at booking",
+      "installments": "3–4 years flexible installments",
+      "possession": "In early blocks and villas"
+    },
+    "amenities": [
+      "Smart city features",
+      "Theme parks",
+      "Golf course",
+      "Overseas blocks"
+    ],
+    "highlights": [
+      "Flagship smart city concept near Islamabad",
+      "Strong attraction for overseas Pakistanis"
+    ],
+    "gallery": [],
+    "featured": true
+  },
+  {
+    "slug": "eighteen-islamabad",
+    "name": "Eighteen Islamabad",
+    "developer": "Ora Developers & Saif Group",
+    "society": "Eighteen Islamabad",
+    "type": "mixed",
+    "status": "under-construction",
+    "location": "Kashmir Highway, Islamabad",
+    "sizes": [
+      "villas",
+      "apartments",
+      "commercial"
+    ],
+    "priceFrom": 30000000,
+    "paymentPlan": {
+      "downPayment": "15–20% at booking",
+      "installments": "3–4 year premium plan",
+      "possession": "As per construction schedule"
+    },
+    "amenities": [
+      "Golf course",
+      "Luxury clubhouse",
+      "High-end retail",
+      "International standard infrastructure"
+    ],
+    "highlights": [
+      "Ultra-premium lifestyle community",
+      "Suited for high-net-worth end users and investors"
+    ],
+    "gallery": [],
+    "featured": false
+  },
+  {
+    "slug": "park-view-city-islamabad",
+    "name": "Park View City Islamabad",
+    "developer": "Vision Group",
+    "society": "Park View City",
+    "type": "residential",
+    "status": "under-construction",
+    "location": "Near Bahria Enclave, Islamabad",
+    "sizes": [
+      "5 marla",
+      "10 marla",
+      "1 kanal"
+    ],
+    "priceFrom": 7000000,
+    "paymentPlan": {
+      "downPayment": "20–25% at booking",
+      "installments": "2–3 year installment plan",
+      "possession": "Available in some developed blocks"
+    },
+    "amenities": [
+      "Hillside location",
+      "Commercial downtown",
+      "School & hospital planned"
+    ],
+    "highlights": [
+      "Popular choice for scenic residential living",
+      "Strong marketing and brand presence"
+    ],
+    "gallery": [],
+    "featured": true
+  }
+]

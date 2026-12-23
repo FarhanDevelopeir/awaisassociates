@@ -1,0 +1,75 @@
+[
+  {
+    "id": "buying",
+    "name": "Property Buying Assistance",
+    "short": "Shortlist and secure the right property in Islamabad.",
+    "description": "End-to-end guidance from requirement analysis to final transfer, focused on safe, documented deals.",
+    "bullets": [
+      "Understand your budget, family needs and preferred societies",
+      "Shortlist verified options in DHA, Bahria, Gulberg, Capital Smart City and CDA sectors",
+      "Arrange site visits and negotiate best possible price",
+      "Manage token, bayana and transfer with clear documentation"
+    ]
+  },
+  {
+    "id": "selling",
+    "name": "Property Selling Services",
+    "short": "Sell your Islamabad property at the right market price.",
+    "description": "Professional marketing and buyer screening to help you sell faster and safely.",
+    "bullets": [
+      "On-ground market assessment and realistic pricing",
+      "Professional listing and promotion to serious buyers",
+      "Manage visits, offers and negotiation on your behalf",
+      "Support with documentation and transfer till final payment"
+    ]
+  },
+  {
+    "id": "investment",
+    "name": "Investment Advisory",
+    "short": "Smart, data-backed investment planning for Islamabad.",
+    "description": "Strategies designed around your risk profile, ticket size and holding period.",
+    "bullets": [
+      "Compare societies and projects by growth, liquidity and risk",
+      "Recommend short, mid and long-term options",
+      "Focus on exit strategy and realistic profit targets",
+      "Special focus on overseas Pakistani investors"
+    ]
+  },
+  {
+    "id": "verification",
+    "name": "File & Legal Verification",
+    "short": "Protect your capital with proper verification.",
+    "description": "Thorough file and project checks before you commit token money or bayana.",
+    "bullets": [
+      "Verify seller identity and ownership documents",
+      "Check society NOCs, approvals and dues status where applicable",
+      "Coordinate with relevant offices for transfer and allotment record",
+      "Highlight risks clearly before you move ahead"
+    ]
+  },
+  {
+    "id": "site-visits",
+    "name": "Site Visits & Tours",
+    "short": "See, compare and decide with clarity.",
+    "description": "Curated site visits to shortlisted options so you can feel the area before deciding.",
+    "bullets": [
+      "Plan efficient site visit routes across Islamabad societies",
+      "Explain on-ground surroundings, access and future development",
+      "Compare pros and cons of each location transparently",
+      "Support with pictures/videos for overseas clients"
+    ]
+  },
+  {
+    "id": "construction",
+    "name": "Construction & Grey Structure Guidance",
+    "short": "Start your home or plaza on the right foundation.",
+    "description": "Introduce you to trusted construction partners and help you estimate realistic budgets.",
+    "bullets": [
+      "Rough cost estimation for grey structure and finishing",
+      "Guidance on bylaws, covered area and layout",
+      "Connect with reliable architects and contractors",
+      "Periodic oversight and feedback if required"
+    ]
+  }
+]
+

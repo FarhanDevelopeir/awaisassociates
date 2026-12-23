@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --ash: #f4f2f0;
+  --ink: #0b0b0b;
+  --ink-2: #1f1d1c;
+  --line: #dedad6;
+  --ember: #c94f00;
+  --ember-2: #a94200;
+  --text: #141312;
+  --muted: #5a5552;
+  --on-ink: #cbc6c2;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ash: var(--ash);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line: var(--line);
+  --color-ember: var(--ember);
+  --color-ember-2: var(--ember-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-on-ink: var(--on-ink);
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button,
+  select {
+    cursor: pointer;
+  }
+  html {
+    -webkit-tap-highlight-color: rgb(201 79 0 / 0.18);
+  }
+  :focus-visible {
+    outline: 3px solid var(--ember);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--ink);
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-left: max(clamp(1.125rem, 4vw, 2.5rem), env(safe-area-inset-left));
+    padding-right: max(
+      clamp(1.125rem, 4vw, 2.5rem),
+      env(safe-area-inset-right)
+    );
+  }
+  .section {
+    padding-block: clamp(3rem, 8vw, 7rem);
+  }
+  .h1 {
+    font-size: clamp(1.9375rem, 1.1rem + 3.6vw, 4rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+  }
+  .h2 {
+    font-size: clamp(1.625rem, 1.3rem + 1.6vw, 2.75rem);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    min-height: 3rem;
+    padding: 0.625rem 1.375rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    transition:
+      background-color 0.15s,
+      scale 0.15s;
+  }
+  .btn:active {
+    scale: 0.97;
+  }
+  .btn-ember {
+    background: var(--ember);
+    color: #fff;
+  }
+  .btn-ember:hover {
+    background: var(--ember-2);
+  }
+  .btn-ink {
+    background: var(--ink);
+    color: #fff;
+  }
+  .btn-ink:hover {
+    background: var(--ink-2);
+  }
+  .btn-line {
+    border: 1.5px solid currentColor;
+  }
+  .btn-line:hover {
+    background: color-mix(in srgb, currentColor 10%, transparent);
+  }
+  .link {
+    display: inline-block;
+    padding-block: 0.625rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--ember);
+    text-underline-offset: 6px;
+  }
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
+  .field {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.625rem 0.875rem;
+    border: 1.5px solid #96908b;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    color: var(--text);
+    font-size: 1rem;
+  }
+  /* A row that swipes sideways on phones; larger screens lay it out as a grid. */
+  .swipe {
+    display: flex;
+    gap: 1rem;
+    margin-inline: calc(clamp(1.125rem, 4vw, 2.5rem) * -1);
+    padding-inline: clamp(1.125rem, 4vw, 2.5rem);
+    scroll-padding-inline: clamp(1.125rem, 4vw, 2.5rem);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .swipe::-webkit-scrollbar {
+    display: none;
+  }
+  .swipe > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+  @media (width >= 40rem) {
+    .swipe {
+      display: grid;
+      margin-inline: 0;
+      padding-inline: 0;
+      overflow: visible;
+    }
+  }
+  .field::placeholder {
+    color: #6e6864;
+  }
+}
+
+/* Keep the Call / WhatsApp bar from sitting on top of the keyboard.
+   Outside any layer so it beats the bar's own display utility. */
+body:has(input:focus, textarea:focus) .mobile-bar {
+  display: none;
+}
+
+/* Lenis eases the scroll itself; native smooth scrolling would fight it. */
+html.lenis {
+  scroll-behavior: auto;
+}
+
+/* First-screen motion is CSS so it starts before any JavaScript loads. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .rise-2 {
+    animation-delay: 0.1s;
+  }
+  .rise-3 {
+    animation-delay: 0.2s;
+  }
+  .hero-photo {
+    animation: settle 2.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .menu-in {
+    animation: menu-in 0.2s ease-out;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+  }
+}
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

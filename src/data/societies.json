@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "dha-islamabad",
+    "name": "DHA Islamabad",
+    "area": "Islamabad Expressway",
+    "city": "Islamabad",
+    "description": "Planned, secure community with multiple developed phases and strong resale demand.",
+    "tags": ["premium", "defence", "secure", "developed"]
+  },
+  {
+    "slug": "bahria-town-islamabad",
+    "name": "Bahria Town Islamabad",
+    "area": "GT Road",
+    "city": "Islamabad",
+    "description": "Mature township with complete facilities, commercial hubs and active rental market.",
+    "tags": ["planned", "family", "commercial"]
+  },
+  {
+    "slug": "gulberg-greens",
+    "name": "Gulberg Greens",
+    "area": "Islamabad Expressway",
+    "city": "Islamabad",
+    "description": "Farmhouse community along the Expressway with high-end living and wide boulevards.",
+    "tags": ["farmhouse", "premium", "expressway"]
+  },
+  {
+    "slug": "gulberg-residencia",
+    "name": "Gulberg Residencia",
+    "area": "Islamabad Expressway",
+    "city": "Islamabad",
+    "description": "Residential plotted community connected with Gulberg Greens and commercial avenues.",
+    "tags": ["residential", "plots", "growing"]
+  },
+  {
+    "slug": "capital-smart-city",
+    "name": "Capital Smart City",
+    "area": "M-2 Motorway",
+    "city": "Islamabad",
+    "description": "Smart-city themed project near the motorway with overseas blocks and large-scale planning.",
+    "tags": ["smart-city", "overseas", "large-scale"]
+  },
+  {
+    "slug": "eighteen",
+    "name": "Eighteen Islamabad",
+    "area": "Kashmir Highway",
+    "city": "Islamabad",
+    "description": "Luxury villas and apartments around an 18-hole golf course with clubhouse and retail.",
+    "tags": ["luxury", "golf", "premium"]
+  },
+  {
+    "slug": "park-view-city",
+    "name": "Park View City Islamabad",
+    "area": "Near Bahria Enclave",
+    "city": "Islamabad",
+    "description": "Scenic hillside society with residential and commercial opportunities.",
+    "tags": ["hillside", "residential", "commercial"]
+  },
+  {
+    "slug": "cda-sectors",
+    "name": "CDA Sectors (E-11, F-11, G-13, G-14, I-8)",
+    "area": "Main Islamabad",
+    "city": "Islamabad",
+    "description": "CDA-maintained sectors with strong end-user and rental demand, ideal for ready homes and apartments.",
+    "tags": ["cda", "ready-homes", "rental"]
+  }
+]
+
