@@ -3,11 +3,14 @@
 import { usePathname } from "next/navigation";
 import { PhoneIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { projects } from "@/lib/projects";
 import { PHONE_HREF } from "@/lib/whatsapp";
 
 /** Always-reachable contact bar on phones. On a project page the message names that project. */
-export function MobileBar() {
+export function MobileBar({
+  projects,
+}: {
+  projects: { slug: string; name: string }[];
+}) {
   const pathname = usePathname();
   const project = projects.find((p) => pathname === `/projects/${p.slug}`);
 

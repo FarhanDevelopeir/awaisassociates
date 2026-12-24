@@ -4,7 +4,8 @@ import Link from "next/link";
 import servicesData from "@/data/services.json";
 import testimonialsData from "@/data/testimonials.json";
 import type { Service, Testimonial } from "@/lib/types";
-import { budgets, projects, statusLabel } from "@/lib/projects";
+import { budgets, statusLabel } from "@/lib/projects";
+import { getProjects } from "@/lib/projects-data";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ContactBand } from "@/components/layout/ContactBand";
 import { PurchaseSteps } from "@/components/home/PurchaseSteps";
@@ -23,10 +24,6 @@ export const metadata: Metadata = {
 const services = servicesData as Service[];
 const testimonials = testimonialsData as Testimonial[];
 const verification = services.find((s) => s.id === "verification");
-
-const featured = projects
-  .filter((p) => p.featured)
-  .sort((a, b) => b.gallery.length - a.gallery.length);
 
 const facts = [
   { value: "5+ years", label: "focused on Islamabad property" },
@@ -57,7 +54,15 @@ const steps = [
   },
 ];
 
-export default function Home() {
+export default async function Home() {
+  const projects = await getProjects();
+  const picks = projects.some((p) => p.featured)
+    ? projects.filter((p) => p.featured)
+    : projects;
+  const featured = [...picks].sort(
+    (a, b) => Number(b.gallery.length > 0) - Number(a.gallery.length > 0),
+  );
+
   return (
     <>
       <section className="relative isolate bg-ink text-white">
@@ -181,7 +186,8 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
             <h2 className="h2 max-w-xl">Projects Awais recommends right now</h2>
             <Link href="/projects" className="link">
-              See all {projects.length} projects
+              See all {projects.length}{" "}
+              {projects.length === 1 ? "project" : "projects"}
             </Link>
           </div>
           <Reveal

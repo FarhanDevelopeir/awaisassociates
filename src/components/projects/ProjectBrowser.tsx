@@ -1,15 +1,15 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { budgets, projects, statusLabel } from "@/lib/projects";
-import type { ProjectStatus } from "@/lib/types";
+import { budgets, statusLabel } from "@/lib/projects";
+import type { Project, ProjectStatus } from "@/lib/types";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 
 const statuses = Object.keys(statusLabel) as ProjectStatus[];
 
 /** Filters live in the URL, so a filtered list can be shared or reopened. */
-export function ProjectBrowser() {
+export function ProjectBrowser({ projects }: { projects: Project[] }) {
   const params = useSearchParams();
   const max = budgets.find((b) => String(b.value) === params.get("budget"));
   const status = statuses.find((s) => s === params.get("status"));
@@ -25,6 +25,7 @@ export function ProjectBrowser() {
 
   return (
     <ProjectList
+      projects={projects}
       budget={max?.value}
       status={status}
       sort={sort}
@@ -34,6 +35,7 @@ export function ProjectBrowser() {
 }
 
 type ProjectListProps = {
+  projects: Project[];
   budget?: number;
   status?: ProjectStatus;
   sort?: "low" | "high";
@@ -41,17 +43,23 @@ type ProjectListProps = {
 };
 
 export function ProjectList({
+  projects,
   budget,
   status,
   sort = "low",
   onChange,
 }: ProjectListProps) {
   const results = projects
-    .filter((p) => !budget || p.priceFrom <= budget)
+    .filter((p) => !budget || (p.priceFrom > 0 && p.priceFrom <= budget))
     .filter((p) => !status || p.status === status)
-    .sort((a, b) =>
-      sort === "low" ? a.priceFrom - b.priceFrom : b.priceFrom - a.priceFrom,
-    );
+    .sort((a, b) => {
+      // Projects without a price go last in either order.
+      if (!a.priceFrom || !b.priceFrom)
+        return Number(!a.priceFrom) - Number(!b.priceFrom);
+      return sort === "low"
+        ? a.priceFrom - b.priceFrom
+        : b.priceFrom - a.priceFrom;
+    });
   const budgetLabel = budgets.find((b) => b.value === budget)?.label;
 
   return (

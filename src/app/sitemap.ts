@@ -1,11 +1,10 @@
 import type { MetadataRoute } from "next";
-import type { Project } from "@/lib/types";
-import projectsData from "@/data/projects.json";
+import { getProjects } from "@/lib/projects-data";
 
 const BASE_URL = "https://awaisassociates.com";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const projects = projectsData as Project[];
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const projects = await getProjects();
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/` },

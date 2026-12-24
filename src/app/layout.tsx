@@ -2,11 +2,6 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Schibsted_Grotesk } from "next/font/google";
 import "./globals.css";
-import { SmoothScroll } from "@/components/layout/SmoothScroll";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
-import { MobileBar } from "@/components/layout/MobileBar";
 
 const schibsted = Schibsted_Grotesk({
   variable: "--font-schibsted",
@@ -38,22 +33,7 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${schibsted.variable} antialiased`}
     >
-      <body className="flex min-h-dvh flex-col pb-[calc(4.25rem+env(safe-area-inset-bottom))] md:pb-0">
-        <a
-          href="#main"
-          className="btn btn-ember sr-only z-50 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:px-5"
-        >
-          Skip to content
-        </a>
-        <SmoothScroll />
-        <Header />
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-        <Footer />
-        <WhatsAppFab />
-        <MobileBar />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

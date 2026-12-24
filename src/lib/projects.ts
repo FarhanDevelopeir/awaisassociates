@@ -1,7 +1,4 @@
-import projectsData from "@/data/projects.json";
-import type { Project, ProjectStatus, ProjectType } from "@/lib/types";
-
-export const projects = projectsData as Project[];
+import type { ProjectStatus, ProjectType } from "@/lib/types";
 
 export const statusLabel: Record<ProjectStatus, string> = {
   ready: "Ready",

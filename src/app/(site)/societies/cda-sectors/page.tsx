@@ -14,9 +14,18 @@ export const metadata: Metadata = {
 const sectors = ["E-11", "F-11", "G-13", "G-14", "I-8"];
 
 const reasons = [
-  { title: "Ready to live in", text: "Houses and apartments in established neighbourhoods, with possession available." },
-  { title: "Steady rental demand", text: "Working professionals and families look for homes here all year." },
-  { title: "Close to everything", text: "Direct access to Islamabad's main business and commercial areas." },
+  {
+    title: "Ready to live in",
+    text: "Houses and apartments in established neighbourhoods, with possession available.",
+  },
+  {
+    title: "Steady rental demand",
+    text: "Working professionals and families look for homes here all year.",
+  },
+  {
+    title: "Close to everything",
+    text: "Direct access to Islamabad's main business and commercial areas.",
+  },
 ];
 
 export default function CdaSectorsPage() {
@@ -50,16 +59,24 @@ export default function CdaSectorsPage() {
       <section className="section">
         <div className="wrap">
           <h2 className="h2">Pick a sector to ask about</h2>
-          <Reveal as="ul" stagger className="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <Reveal
+            as="ul"
+            stagger
+            className="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5"
+          >
             {sectors.map((s) => (
               <li key={s} className="last:max-sm:col-span-2">
                 <a
-                  href={waLink(`Hi Awais Associates, what homes or apartments are available in ${s}, Islamabad?`)}
+                  href={waLink(
+                    `Hi Awais Associates, what homes or apartments are available in ${s}, Islamabad?`,
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group block rounded-lg bg-ash p-5 transition-colors hover:bg-ink hover:text-white sm:p-6"
                 >
-                  <span className="block text-4xl font-bold tracking-tight">{s}</span>
+                  <span className="block text-4xl font-bold tracking-tight">
+                    {s}
+                  </span>
                   <span className="mt-3 block text-sm text-muted sm:mt-6 sm:text-base group-hover:text-on-ink">
                     Ask on WhatsApp
                   </span>

@@ -18,9 +18,18 @@ const principles = [
 ];
 
 const clients = [
-  { title: "Families", text: "Upgrading a home or building a first house, in an area that suits daily life." },
-  { title: "Investors", text: "Building a small portfolio with a clear holding period and a way to exit." },
-  { title: "Overseas Pakistanis", text: "Buying from abroad with photos, video and regular updates from the ground." },
+  {
+    title: "Families",
+    text: "Upgrading a home or building a first house, in an area that suits daily life.",
+  },
+  {
+    title: "Investors",
+    text: "Building a small portfolio with a clear holding period and a way to exit.",
+  },
+  {
+    title: "Overseas Pakistanis",
+    text: "Buying from abroad with photos, video and regular updates from the ground.",
+  },
 ];
 
 export default function AboutPage() {
@@ -49,13 +58,15 @@ export default function AboutPage() {
 
       <section className="section">
         <Reveal stagger className="wrap grid gap-10 lg:grid-cols-2 lg:gap-20">
-          <h2 className="h2 max-w-md">Long-term value matters more than a quick sale</h2>
+          <h2 className="h2 max-w-md">
+            Long-term value matters more than a quick sale
+          </h2>
           <div>
             <p className="text-lg text-muted">
-              Most of the work is in DHA Islamabad, Bahria Town, Gulberg, Capital
-              Smart City and the CDA sectors. Knowing a few areas well makes it
-              easier to say which option is right, and which one to walk away
-              from.
+              Most of the work is in DHA Islamabad, Bahria Town, Gulberg,
+              Capital Smart City and the CDA sectors. Knowing a few areas well
+              makes it easier to say which option is right, and which one to
+              walk away from.
             </p>
             <ul className="mt-7 grid gap-3.5 text-lg">
               {principles.map((p) => (

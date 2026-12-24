@@ -32,6 +32,30 @@ export type Project = {
   featured: boolean;
 };
 
+/** A row of the Supabase "projects" table (see supabase/setup.sql). */
+export type ProjectRow = {
+  id: string;
+  slug: string;
+  name: string;
+  developer: string;
+  society: string;
+  type: ProjectType;
+  status: ProjectStatus;
+  location: string;
+  sizes: string[];
+  price_from: number;
+  down_payment: string;
+  installments: string;
+  possession: string;
+  amenities: string[];
+  highlights: string[];
+  gallery: Project["gallery"];
+  featured: boolean;
+  published: boolean;
+  created_at: string;
+  updated_at: string;
+};
+
 export type Society = {
   slug: string;
   name: string;
@@ -56,4 +80,3 @@ export type Testimonial = {
   source?: string;
   rating?: number; // 1–5
 };
-

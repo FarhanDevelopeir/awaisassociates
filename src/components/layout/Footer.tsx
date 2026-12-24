@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { Logo } from "@/components/layout/Logo";
 import { navItems } from "@/lib/nav";
-import { projects } from "@/lib/projects";
+import { getProjects } from "@/lib/projects-data";
 import { PHONE_DISPLAY, PHONE_HREF, waLink } from "@/lib/whatsapp";
 
 const COPYRIGHT_YEAR = 2026;
 
-export function Footer() {
+export async function Footer() {
+  const projects = await getProjects();
+
   return (
     <footer className="bg-ink text-on-ink">
       <div className="wrap grid grid-cols-2 gap-x-6 gap-y-8 py-10 sm:gap-10 sm:py-14 lg:grid-cols-[1.6fr_1fr_1.4fr_1.2fr]">
@@ -38,6 +40,7 @@ export function Footer() {
           <ul className="mt-1 lg:mt-3">
             {projects
               .filter((p) => p.featured)
+              .slice(0, 6)
               .map((p) => (
                 <li key={p.slug}>
                   <Link
